@@ -14,7 +14,7 @@
 -- ===================== BOOTSTRAPPER =====================
 do
     -- ====== EDIT THIS LINE ======
-    local SCRIPT_URL = "https://raw.githubusercontent.com/scriptc907-coder/Ps99rngeventauto/refs/heads/main/rng%20eventscript"
+    local SCRIPT_URL = "https://raw.githubusercontent.com/w7041550-droid/jjjjj/refs/heads/main/aaa"
     -- ============================
 
     if SCRIPT_URL:find("YourName") or SCRIPT_URL:find("your%-host") then
